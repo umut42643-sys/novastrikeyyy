@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OFF TEAM ESPORTS PLATFORM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>OFF TEAM ESPORTS</h1>
+<nav>
+<button onclick="openTab('profile')">Profil</button>
+<button onclick="openTab('stats')">İstatistik</button>
+<button onclick="openTab('maps')">Haritalar</button>
+<button onclick="openTab('analysis')">Performans</button>
+<button onclick="openTab('news')">Haberler</button>
+</nav>
+</header>
+
+<main>
+
+<section id="profile" class="tab active">
+<h2>Oyuncu Profili</h2>
+<input id="nickname" placeholder="Oyun Nicki">
+<button onclick="connectAccount()">Hesabı Bağla</button>
+
+<div id="profileBox"></div>
+</section>
+
+<section id="stats" class="tab">
+<h2>Oyun İstatistikleri</h2>
+<div id="statsBox"></div>
+</section>
+
+<section id="maps" class="tab">
+<h2>En Çok Oynanan Haritalar</h2>
+<ul id="mapBox"></ul>
+</section>
+
+<section id="analysis" class="tab">
+<h2>AI Performans Analizi</h2>
+<div id="analysisBox"></div>
+</section>
+
+<section id="news" class="tab">
+<h2>E-Spor Haberleri</h2>
+<div id="newsBox"></div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 OFF TEAM ESPORTS</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
